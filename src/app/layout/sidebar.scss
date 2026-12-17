@@ -1,0 +1,84 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding: var(--space-4) var(--space-3);
+  background: var(--sidebar);
+  color: var(--sidebar-ink);
+  min-height: 100dvh;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: var(--space-2);
+  border-radius: var(--radius-md);
+}
+
+.logo-symbol {
+  display: none;
+}
+
+ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  color: var(--sidebar-ink);
+  font: var(--text-body-strong);
+  text-decoration: none;
+
+  &:hover {
+    background: color-mix(in srgb, var(--sidebar-ink) 10%, transparent);
+  }
+
+  &.active {
+    background: var(--brand);
+    color: var(--on-brand);
+  }
+}
+
+:focus-visible {
+  outline-color: var(--sidebar-ink);
+}
+
+// Écran étroit : menu replié, symbole seul, libellés masqués visuellement.
+@media (max-width: 900px) {
+  :host {
+    padding-inline: var(--space-2);
+  }
+
+  .logo-full {
+    display: none;
+  }
+
+  .logo-symbol {
+    display: block;
+  }
+
+  .brand,
+  nav a {
+    justify-content: center;
+  }
+
+  .label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+}

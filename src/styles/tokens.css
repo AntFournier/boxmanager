@@ -1,0 +1,110 @@
+/* Box Manager Web — generated from tokens.json */
+:root, [data-theme="light"] {
+  --brand: #d7192d; /* Rouge Box Manager. Symbole du logo, bouton principal, élément actif du menu. Texte on-brand dessus (5,2:1). */
+  --brand-hover: #b01225; /* Survol et état pressé du bouton principal. Texte on-brand dessus (7,1:1). */
+  --brand-text: #d7192d; /* Rouge employé comme texte : liens, mot « Web » du logo, chiffres clés. Sur surface (≥ 4,6:1 dans les deux thèmes). */
+  --brand-tint: #fdecee; /* Fond de ligne sélectionnée, badge discret, zone mise en avant. Texte ink dessus. */
+  --on-brand: #ffffff; /* Texte et icônes posés sur brand ou brand-hover. */
+  --ink: #141414; /* Noir Box Manager. Texte principal et titres sur surface et surface-alt. */
+  --ink-muted: #5f5f5c; /* Texte secondaire : libellés, aides, dates. Sur surface et surface-alt (≥ 5,9:1). */
+  --surface: #ffffff; /* Fond des pages, cartes et tableaux. */
+  --surface-alt: #f6f6f4; /* Fond de l'espace de travail derrière les cartes, lignes alternées, en-têtes de tableau. */
+  --sidebar: #141414; /* Menu latéral noir. Texte sidebar-ink dessus, élément actif en brand. */
+  --sidebar-ink: #f2f2f0; /* Texte et icônes du menu latéral (≥ 16:1 sur sidebar). */
+  --border: #e4e4e1; /* Bordures de cartes, séparateurs de lignes de tableau. Pas pour les champs de saisie. */
+  --border-strong: #8a8a86; /* Bordure des champs de saisie et cases à cocher (≥ 3:1 sur surface). */
+  --success: #1e7a47; /* Statut « libre » d'un box, facture payée, confirmation. Texte ou pastille sur surface. */
+  --warning: #9a5b00; /* Statut « réservé » et « en préavis », stock bas. Texte ou pastille sur surface. */
+  --info: #1d5bb8; /* Statut « loué », informations neutres. Texte ou pastille sur surface. */
+  --danger: #a8172a; /* Statut « bloqué » (impayé), facture en retard, erreur, suppression. Plus sombre que brand en clair : toujours accompagné d'une icône ou d'un libellé, jamais signalé par la couleur seule. */
+  --shadow-card: 0 1px 2px rgba(20,20,20,0.06), 0 1px 3px rgba(20,20,20,0.08); /* Cartes et tableaux posés sur surface-alt. */
+  --shadow-overlay: 0 8px 24px rgba(20,20,20,0.18); /* Modales, menus déroulants, signature. */
+}
+[data-theme="dark"] {
+  --brand: #d7192d;
+  --brand-hover: #b01225;
+  --brand-text: #f0465a;
+  --brand-tint: #3a1217;
+  --on-brand: #ffffff;
+  --ink: #f2f2f0;
+  --ink-muted: #a3a3a0;
+  --surface: #141414;
+  --surface-alt: #1c1c1b;
+  --sidebar: #0b0b0b;
+  --sidebar-ink: #f2f2f0;
+  --border: #2e2e2c;
+  --border-strong: #6e6e6a;
+  --success: #4cc184;
+  --warning: #f0a93b;
+  --info: #6fa3f2;
+  --danger: #ff6b7a;
+}
+:root {
+  --space-1: 4px; /* Écart icône–texte, intérieur des pastilles. */
+  --space-2: 8px; /* Écart entre champs liés, intérieur vertical des boutons. */
+  --space-3: 12px; /* Hauteur des lignes de tableau (padding vertical), écart entre boutons. */
+  --space-4: 16px; /* Padding des cartes et des champs, écart standard. */
+  --space-6: 24px; /* Écart entre sections d'un écran, marge de page sur tablette. */
+  --space-8: 32px; /* Marge de page sur PC, écart entre blocs du tableau de bord. */
+  --radius-sm: 6px; /* Champs, pastilles de statut, cases. */
+  --radius-md: 10px; /* Boutons, cartes, menus déroulants. */
+  --radius-lg: 14px; /* Fenêtres modales, grandes cartes ; même proportion que le coin du symbole. */
+  --radius-pill: 999px; /* Badges de compteur, sélecteur de centre. */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --text-display: 700 32px/38px var(--font-sans);
+  --text-h1: 700 24px/32px var(--font-sans);
+  --text-h2: 600 18px/26px var(--font-sans);
+  --text-body: 400 15px/22px var(--font-sans);
+  --text-body-strong: 600 15px/22px var(--font-sans);
+  --text-small: 400 13px/18px var(--font-sans);
+  --text-label: 600 12px/16px var(--font-sans);
+}
+.display {
+  font-family: var(--font-sans);
+  font-size: 32px;
+  line-height: 38px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.h1 {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.h2 {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body-strong {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.small {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}

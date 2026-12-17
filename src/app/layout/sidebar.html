@@ -1,0 +1,36 @@
+<a class="brand" routerLink="/tableau-de-bord">
+  <img
+    class="logo-full"
+    ngSrc="logos/box-manager-web-horizontal-negatif.svg"
+    width="180"
+    height="28"
+    alt="Box Manager Web"
+    priority
+  />
+  <img
+    class="logo-symbol"
+    ngSrc="logos/box-manager-web-symbole.svg"
+    width="32"
+    height="32"
+    alt="Box Manager Web"
+    priority
+  />
+</a>
+
+<nav [attr.aria-label]="i18n.t('app.mainNav')">
+  <ul>
+    @for (item of items; track item.path) {
+      <li>
+        <a
+          [routerLink]="item.path"
+          routerLinkActive="active"
+          ariaCurrentWhenActive="page"
+          [attr.title]="i18n.t(item.label)"
+        >
+          <app-icon [name]="item.icon" />
+          <span class="label">{{ i18n.t(item.label) }}</span>
+        </a>
+      </li>
+    }
+  </ul>
+</nav>
