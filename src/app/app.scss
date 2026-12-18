@@ -1,6 +1,6 @@
 :host {
   display: grid;
-  grid-template-columns: 240px 1fr;
+  grid-template-columns: 240px minmax(0, 1fr);
   min-height: 100dvh;
 }
 
@@ -53,7 +53,7 @@ main {
 
 @media (max-width: 900px) {
   :host {
-    grid-template-columns: 72px 1fr;
+    grid-template-columns: 72px minmax(0, 1fr);
   }
 
   main {
@@ -62,5 +62,15 @@ main {
 
   .notice {
     margin-inline: var(--space-6);
+  }
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: var(--space-4);
+  }
+
+  .notice {
+    margin-inline: var(--space-4);
   }
 }
